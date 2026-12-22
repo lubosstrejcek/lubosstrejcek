@@ -58,3 +58,4 @@ Docker-based solution for monitoring Victron Energy systems, created during Vict
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lubosstrejcek/)
 [![STREYDA](https://img.shields.io/badge/STREYDA-000000?style=flat&logo=github&logoColor=white)](https://github.com/STREYDA)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/lubosstrejcek)
